@@ -1,0 +1,20 @@
+@config "../tailwind.config.js";
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { background: #0A0A0F; }
+
+body {
+  background: #0A0A0F;
+  color: #F0EEF8;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #16161E; }
+::-webkit-scrollbar-thumb { background: #2E2E40; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #3E3E55; }
